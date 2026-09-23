@@ -283,12 +283,12 @@
       "anchors": [
         {
           "anchor": "Storybook",
-          "href": "https://storybook.mavka.agency/?path=/story/base-components-buttons--primary",
+          "href": "https://storybook.stepanu.com/?path=/story/overview-welcome-to-mds--welcome",
           "icon": "book-open-cover"
         },
         {
           "anchor": "Figma",
-          "href": "https://www.figma.com/design/LBQd6WF75IDv78TZYrMvgJ/%E2%9C%A6-PREVIEW-%E2%9C%A6--Mavka-BETA--1.1-?t=Yb2n77LbrPnLiAak-0",
+          "href": "https://www.figma.com/design/",
           "icon": "figma"
         },
         {
@@ -313,7 +313,7 @@
     "primary": {
       "type": "button",
       "label": "Get PRO",
-      "href": "https://system.mavka.agency/"
+      "href": "https://system.stepanu.com/"
     }
   },
   "contextual": {
